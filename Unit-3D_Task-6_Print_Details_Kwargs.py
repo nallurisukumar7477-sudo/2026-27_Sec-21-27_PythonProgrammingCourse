@@ -1,0 +1,7 @@
+# Program to print details using keyword variable-length arguments
+
+def print_details(**kwargs):
+    for key, value in kwargs.items():
+        print(key, ":", value)
+
+print_details(name="Krishna", age=26, city="Guntur")
